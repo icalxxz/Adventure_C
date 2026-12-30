@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 
-int main (int argc, char *argv[]) {
+int main (void) {
     int N, point;
     float diskon = 0.0f;
 
@@ -22,7 +22,7 @@ int main (int argc, char *argv[]) {
     } else if (point >= 500)
     {
         diskon = 0.10f;
-        printf("Member Silver, Diskon10%%\n");
+        printf("Member Silver, Diskon 10%%\n");
     } else {
         printf("Tidak memiliki member");
     }
