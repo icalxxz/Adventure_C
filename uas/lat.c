@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int main (int argc, char *argv[]) {
+int main (void) {
     int point, N;
     float diskon = 0.0f;
 
